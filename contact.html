@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Portfolio | Contact</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header section with navigation -->
+    <header>
+        <div class="container">
+            <h1>My E-Portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="reflections.html" class="dropdown-toggle">Reflections</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="reflections/week2.html">Week 2</a></li>
+                            <li><a href="reflections/week3.html">Week 3</a></li>
+                            <li><a href="reflections/week4.html">Week 4</a></li>
+                            <li><a href="reflections/week5.html">Week 5</a></li>
+                            <li><a href="reflections/week6.html">Week 6</a></li>
+                            <li><a href="reflections/week7.html">Week 7</a></li>
+                            <li><a href="reflections/week8.html">Week 8</a></li>
+                            <li><a href="reflections/week9.html">Week 9</a></li>
+                            <li><a href="reflections/week10.html">Week 10</a></li>
+                            <li><a href="reflections/week11.html">Week 11</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main content section -->
+    <main>
+        <section class="contact-section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <p>Feel free to reach out if you have any questions or would like to collaborate on a project.</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><strong>Email:</strong> sanisha.shrestha@gmail.com</p>
+                        <p><strong>Phone:</strong> +44 749 3142 131</p>
+                        <p><strong>Location:</strong> London, United Kingdom</p>
+                        
+                        <h3>Connect With Me</h3>
+                        <ul class="social-list">
+                            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        <!-- Contact Form -->
+                        <form id="contactForm" onsubmit="return validateForm()">
+                            <div class="form-group">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name">
+                                <span class="error" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email">
+                                <span class="error" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject:</label>
+                                <input type="text" id="subject" name="subject">
+                                <span class="error" id="subjectError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message:</label>
+                                <textarea id="message" name="message" rows="5"></textarea>
+                                <span class="error" id="messageError"></span>
+                            </div>
+                            
+                            <div class="form-buttons">
+                                <button type="submit" class="btn submit-btn">Submit</button>
+                                <button type="reset" class="btn reset-btn">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <div class="container">
+            <p>Sanisha Shrestha</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/validation.js"></script>
+    <script src="js/dropdown.js"></script>
+</body>
+</html>
